@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theapesofficial.com/sitemap.xml
