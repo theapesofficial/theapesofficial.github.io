@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>psst</title>
+<style>
+body{margin:0;padding:24px;background:#fff;color:#000;font-family:"Times New Roman",Times,serif}
+h1{color:#0000EE;text-decoration:underline;font-size:28px;margin:0 0 20px}
+button#nope{font-size:clamp(40px,12vw,96px);font-weight:bold;padding:30px 40px;margin:20px 0;cursor:pointer}
+video{display:none;width:100%;max-width:420px;margin-top:20px}
+small{display:block;margin-top:40px;font-size:12px}
+</style>
+</head>
+<body>
+<h1>u shouldnt be here</h1>
+<p>seriously. go back.</p>
+<button id="nope" type="button">DO NOT PRESS</button>
+<video id="v" src="../../assets/psst.mp4" playsinline preload="auto"></video>
+<p><a href="../">ok fine take me back</a></p>
+<small>video: @smerdino on tiktok. we are not responsible for any of this</small>
+<script>
+document.getElementById('nope').addEventListener('click', function () {
+  var v = document.getElementById('v');
+  v.style.display = 'block';
+  v.muted = false;
+  v.volume = 1;
+  v.controls = true;
+  var p = v.play();
+  if (p && p.catch) p.catch(function () {});
+  if (v.requestFullscreen) { v.requestFullscreen().catch(function () {}); }
+  else if (v.webkitEnterFullscreen) { try { v.webkitEnterFullscreen(); } catch (e) {} }
+  else if (v.webkitRequestFullscreen) { v.webkitRequestFullscreen(); }
+});
+</script>
+</body>
+</html>
