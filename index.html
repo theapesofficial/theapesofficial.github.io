@@ -24,7 +24,10 @@ body{margin:0;background:#121010}
 html{scroll-behavior:smooth}
 a{color:#F2C230}a:hover{color:#FFE08A}
 a:focus-visible{outline:3px solid #F2C230;outline-offset:3px}
-.xoxo{display:inline-block;transition:transform .2s,color .2s}.xoxo:hover,.xoxo:focus-visible{transform:rotate(-8deg) scale(1.15);color:#F2C230 !important}
+.xoxo{display:inline-block;transition:transform .2s,color .2s;animation:xoxo-beat 6s ease-in-out 2s infinite}
+@keyframes xoxo-beat{0%,86%,100%{transform:none;color:inherit}90%{transform:rotate(-8deg) scale(1.3);color:#F2C230}94%{transform:rotate(4deg) scale(1.1);color:#F2C230}}
+@media (prefers-reduced-motion:reduce){.xoxo{animation:none}}
+.xoxo:hover,.xoxo:focus-visible{animation:none}.xoxo:hover,.xoxo:focus-visible{transform:rotate(-8deg) scale(1.15);color:#F2C230 !important}
 .tile-link{transition:filter .15s, transform .15s}.tile-link:hover{filter:brightness(1.15);transform:translateY(-2px)}
 @media (max-width: 640px){.navlink{display:none !important}}
 </style>
@@ -161,10 +164,12 @@ Pre-save “Disobey!!!”</a>
 <span style="font-size: 14px; opacity: 0.85">Coming Jun 2027</span>
 </li>
 
-<li style="display: flex; flex-direction: column; gap: 6px; padding: 18px; min-height: 120px; box-sizing: border-box; border: 1px solid #3A3430; color: #E4DCCB;">
+<li style="display: flex">
+<a href="#signature" class="tile-link" style="flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 18px; min-height: 120px; box-sizing: border-box; border: 1px dashed #F2C230; color: #E4DCCB; text-decoration: none">
 <span style="font-family: Anton, Impact, sans-serif; font-size: 34px">09</span>
 <span style="font-weight: 800; font-size: 17px">Aside</span>
-<span style="font-size: 14px; opacity: 0.85">Jul 2027… or sooner, if you know where to look.</span>
+<span style="font-size: 14px; opacity: 0.85">Jul 2027… or sooner, if you know where to look ↓</span>
+</a>
 </li>
 
 </ol>
@@ -178,6 +183,7 @@ Pre-save “Disobey!!!”</a>
 <p style="margin: 0; font-weight: 800; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #F2C230">About</p>
 <h2 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(48px, 6vw, 84px); line-height: 0.95; text-transform: uppercase">Three of us. Turns out that’s plenty.</h2>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #E4DCCB; max-width: 640px">The Apes started in 2022 at CSA Pacì Paciana, the Bergamo social centre that saw us born. Since then: around 70 shows across Italy, a night on the stage of Teatro Ariston in Sanremo, a debut album, <i>Evolution Anthems</i>, and a growing crowd of listeners in the UK.</p>
+<p style="margin: 0; font-family: 'Rock Salt', cursive; font-size: 17px; color: #F2C230">We sign everything we mean.</p>
 </div>
 <dl style="flex: 1 1 320px; min-width: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; align-content: end">
 <div><dt style="font-size: 14px; color: #B8AE9E; text-transform: uppercase; letter-spacing: 0.1em">Shows</dt><dd style="margin: 4px 0 0; font-family: Anton, Impact, sans-serif; font-size: 56px">~70</dd></div>
@@ -281,8 +287,8 @@ Pre-save “Disobey!!!”</a>
 </div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; border-top: 1px solid #2E2A27; padding-top: 28px">
-<div style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 13px; color: #8C8273; font-style: italic">Some things are only for those who read to the end.</p>
-<p style="margin: 0; font-family: 'Rock Salt', cursive; font-size: 22px; color: #F2EBDD">-The Apes <a href="xoxo/" aria-label="xoxo" class="xoxo" style="color: inherit; text-decoration: none">xoxo</a></p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 13px; color: #8C8273; font-style: italic">Psst. Our signature isn’t just a signature.</p>
+<p id="signature" style="margin: 0; font-family: 'Rock Salt', cursive; font-size: 22px; color: #F2EBDD; scroll-margin-bottom: 40px">-The Apes <a href="xoxo/" aria-label="xoxo" class="xoxo" style="color: inherit; text-decoration: none">xoxo</a></p></div>
 <p style="margin: 0; font-size: 14px; color: #A69C8C">© 2026 The Apes · Bergamo, Italy · Self-released (crazy monkeys)</p>
 </div>
 </footer>
